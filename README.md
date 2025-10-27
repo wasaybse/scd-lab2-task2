@@ -18,7 +18,7 @@ Create a class Rectangle with attributes length and width, each of which default
     public double getWidth() { return width; }
     public double getArea() { return length * width; }
     public double getPerimeter() { return 2 * (length + width); }
-}
+    }
 
     public class RectangleTest {
     public static void main(String[] args) {
